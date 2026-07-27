@@ -1,0 +1,62 @@
+body{
+    margin:0;
+    padding:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:url("building_image.jpg");
+    background-size:cover;
+    background-position:center;
+    font-family:Arial,sans-serif;
+}
+
+.container{
+    width:500px;
+    background:rgba(255,255,255,.92);
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,0,0,.4);
+    text-align:center;
+}
+
+.logo{
+    width:90px;
+    height:90px;
+    display:block;
+    margin:auto;
+}
+
+h1{
+    font-size:45px;
+    font-weight:bold;
+    margin:20px 0;
+}
+
+.info{
+    font-size:22px;
+    font-weight:bold;
+    margin:20px 0;
+}
+
+.success{
+    font-size:22px;
+    color:green;
+    font-weight:bold;
+}
+
+.logout{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 35px;
+    background:green;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.logout:hover{
+    background:darkgreen;
+}
